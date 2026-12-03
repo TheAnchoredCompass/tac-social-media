@@ -158,7 +158,10 @@
    "[calm, warm] So you pause. You tell Tack you feel taken for granted. And it helps you name your limit, kindly.",
    "[relieved, confident] Calm. Clear. No argument needed. And they show up on time.",
    "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
-  ]
+  ],
+  "music": "track_week7.mp3",
+  "musicCredit": "original bed made with ElevenLabs Music (paid plan, commercial use)",
+  "musicVol": 0.26
  },
  "joke": {
   "contact": "Sam",
@@ -179,7 +182,10 @@
    "[calm, warm] So you pause. You tell Tack you didn't mean it, and you still care. And it helps you lead with that.",
    "[relieved, warm] Hurt first. Intent second. And the fight never starts.",
    "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
-  ]
+  ],
+  "music": "track_week7.mp3",
+  "musicCredit": "original bed made with ElevenLabs Music (paid plan, commercial use)",
+  "musicVol": 0.26
  },
  "silence": {
   "contact": "Jamie",
@@ -200,7 +206,10 @@
    "[calm, warm] So you pause. You tell Tack you felt forgotten. And it helps you answer with confidence, not hurt.",
    "[light, confident] Secure. Easy. And if it happens again, you'll know what to say.",
    "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
-  ]
+  ],
+  "music": "track_week7.mp3",
+  "musicCredit": "original bed made with ElevenLabs Music (paid plan, commercial use)",
+  "musicVol": 0.26
  },
  "shift": {
   "contact": "Morgan",
@@ -221,7 +230,10 @@
    "[calm, warm] So you pause. You tell Tack you feel guilty saying no. And it helps you keep it short and kind.",
    "[relieved] One line. No apology needed. And nobody's upset.",
    "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
-  ]
+  ],
+  "music": "track_week7.mp3",
+  "musicCredit": "original bed made with ElevenLabs Music (paid plan, commercial use)",
+  "musicVol": 0.26
  },
  "hosting": {
   "contact": "Jess",
@@ -242,6 +254,9 @@
    "[calm, warm] So you pause. You tell Tack you love hosting, and you're worn out. And it helps you ask for help.",
    "[warm, relieved] A real ask. Not a guilt trip. And this year, everyone pitches in.",
    "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
-  ]
+  ],
+  "music": "track_week7.mp3",
+  "musicCredit": "original bed made with ElevenLabs Music (paid plan, commercial use)",
+  "musicVol": 0.26
  }
 }

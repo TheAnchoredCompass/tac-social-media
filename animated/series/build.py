@@ -80,7 +80,7 @@ def build(name, preview=False):
             ff.stdin.write(pg.screenshot(type='jpeg', quality=93))
         ff.stdin.close(); ff.wait(); b.close()
     total = T['total']
-    music = os.path.join(SRC, 'track_calmmind.m4a')
+    music = os.path.join(SRC, c.get('music', 'track_calmmind.m4a'))
     inputs = ['-i', silent]
     for p in vo: inputs += ['-i', p]
     inputs += ['-i', music, '-i', music, '-i', music]
@@ -89,7 +89,7 @@ def build(name, preview=False):
         ms = int(s * 1000)
         fl.append(f'[{i + 1}:a]aformat=sample_rates=44100:channel_layouts=stereo,adelay={ms}|{ms}[v{i}]')
     fl.append('[6:a][7:a]acrossfade=d=2[m01];[m01][8:a]acrossfade=d=2,'
-              f'atrim=0:{total},afade=t=in:d=0.8,afade=t=out:st={total - 2.2}:d=2.2,volume=0.20,'
+              f'atrim=0:{total},afade=t=in:d=0.8,afade=t=out:st={total - 2.2}:d=2.2,volume={c.get("musicVol", 0.20)},'
               'aformat=sample_rates=44100:channel_layouts=stereo[mus]')
     fl.append('[v0][v1][v2][v3][v4]amix=inputs=5:normalize=0:duration=longest[vox]')
     fl.append(f'[vox][mus]amix=inputs=2:normalize=0:duration=longest,atrim=0:{total},loudnorm=I=-16:TP=-1.5:LRA=11[a]')
@@ -101,7 +101,7 @@ def build(name, preview=False):
     vname = {'female': "My Woman's Voice"}.get(c.get('voice'), 'My Cloned Voice 2')
     md = [f'# {name}: narration ({vname}, eleven_v4, one take each)', '| Starts | Line |', '|---|---|']
     md += [f'| {s:.2f}s | {l} |' for s, l in zip(starts, lines)]
-    md.append(f'\nVideo {total:.1f}s, 1080x1920, 30 fps. Music: Calm Mind (Pixabay license), lowered under the voice; mix -16 LUFS.')
+    md.append(f'\nVideo {total:.1f}s, 1080x1920, 30 fps. Music: ' + c.get('musicCredit', 'Calm Mind (Pixabay license)') + ', lowered under the voice; mix -16 LUFS.')
     md.append('Line 5 is the shared closing take for this voice (series/_src/closing/).')
     open(os.path.join(out, 'NARRATION.md'), 'w').write('\n'.join(md) + '\n')
     os.remove(silent)
