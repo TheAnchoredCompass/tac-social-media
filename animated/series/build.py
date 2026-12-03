@@ -98,10 +98,11 @@ def build(name, preview=False):
                           ['-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[a]', '-c:v', 'copy',
                            '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', final])
     lines = c['narration']
-    md = [f'# {name}: narration (My Cloned Voice 2, eleven_v4, one take each)', '| Starts | Line |', '|---|---|']
+    vname = {'female': "My Woman's Voice"}.get(c.get('voice'), 'My Cloned Voice 2')
+    md = [f'# {name}: narration ({vname}, eleven_v4, one take each)', '| Starts | Line |', '|---|---|']
     md += [f'| {s:.2f}s | {l} |' for s, l in zip(starts, lines)]
     md.append(f'\nVideo {total:.1f}s, 1080x1920, 30 fps. Music: Calm Mind (Pixabay license), lowered under the voice; mix -16 LUFS.')
-    md.append('Line 5 is the shared closing take (series/_src/s5_stay_anchored.mp3).')
+    md.append('Line 5 is the shared closing take for this voice (series/_src/closing/).')
     open(os.path.join(out, 'NARRATION.md'), 'w').write('\n'.join(md) + '\n')
     os.remove(silent)
     return T, starts

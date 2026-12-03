@@ -138,5 +138,110 @@
    "[relieved, light] Calm words. And the problem solves itself.",
    "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
   ]
+ },
+ "late": {
+  "contact": "Taylor",
+  "contactSub": "Best friend",
+  "initial": "T",
+  "caption1": "Late. Again.",
+  "incoming": "Running 20 min late, sorry!! Order me a drink? 🙏",
+  "bad": "You're ALWAYS late. Do you even respect my time?",
+  "question": "My best friend is late every single time we meet. I'm sitting here annoyed. What do I say?",
+  "answerLead": "Say your limit, not their flaws.",
+  "answerTry": "Try: “No worries. I can stay until 7:30. If that's tight, let's pick another night.”",
+  "good": "No worries. I can stay until 7:30. If that's tight, let's pick another night.",
+  "reply": "Fair. Leaving now, I'll be there by 7. Drinks on me 😅",
+  "voice": "male",
+  "narration": [
+   "[annoyed] Late. Again. And you're sitting there, watching the door.",
+   "[regretful, slower] But a lecture by text won't get them there any faster.",
+   "[calm, warm] So you pause. You tell Tack you feel taken for granted. And it helps you name your limit, kindly.",
+   "[relieved, confident] Calm. Clear. No argument needed. And they show up on time.",
+   "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
+  ]
+ },
+ "joke": {
+  "contact": "Sam",
+  "contactSub": "Partner",
+  "initial": "S",
+  "caption1": "“That really hurt.”",
+  "incoming": "That joke about my cooking at dinner really hurt. In front of everyone.",
+  "bad": "Oh come on, I was kidding. You're way too sensitive.",
+  "question": "My partner says my joke at dinner hurt them. I didn't mean it that way. How do I respond?",
+  "answerLead": "Acknowledge the hurt before you explain.",
+  "answerTry": "Try: “I'm sorry. I didn't mean it to hurt, but it did, and that matters more. Thank you for telling me.”",
+  "good": "I'm sorry. I didn't mean it to hurt, but it did, and that matters more. Thank you for telling me.",
+  "reply": "Thank you. That means a lot ❤️",
+  "voice": "female",
+  "narration": [
+   "[defensive] They say your joke hurt. And your first instinct is to defend yourself.",
+   "[regretful, slower] But “you're too sensitive” just hurts them twice.",
+   "[calm, warm] So you pause. You tell Tack you didn't mean it, and you still care. And it helps you lead with that.",
+   "[relieved, warm] Hurt first. Intent second. And the fight never starts.",
+   "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
+  ]
+ },
+ "silence": {
+  "contact": "Jamie",
+  "contactSub": "Second date?",
+  "initial": "J",
+  "caption1": "Three days of silence.",
+  "incoming": "Hey! Sorry, crazy week. Still up for Saturday?",
+  "bad": "Oh, NOW you remember I exist?",
+  "question": "My date went quiet for three days, then texted like nothing happened. I'm hurt. Do I call it out?",
+  "answerLead": "Answer the invite, not the silence.",
+  "answerTry": "Try: “Hey! Saturday works. Same place at 7?” If the pattern repeats, then talk about it.",
+  "good": "Hey! Saturday works. Same place at 7?",
+  "reply": "Perfect. Can't wait 😊",
+  "voice": "female",
+  "narration": [
+   "[hurt, wry] Three days of nothing. Then, like nothing happened.",
+   "[regretful, slower] Sarcasm feels good for a second. Then it costs you the date.",
+   "[calm, warm] So you pause. You tell Tack you felt forgotten. And it helps you answer with confidence, not hurt.",
+   "[light, confident] Secure. Easy. And if it happens again, you'll know what to say.",
+   "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
+  ]
+ },
+ "shift": {
+  "contact": "Morgan",
+  "contactSub": "Coworker",
+  "initial": "M",
+  "caption1": "The favor you can't do.",
+  "incoming": "Can you cover my shift Saturday? Pleeease, you're the best 🙏",
+  "bad": "I'm SO sorry, I really wish I could, I feel terrible, it's just that I have this thing and…",
+  "question": "A coworker wants me to cover their Saturday shift. I can't. Why do I feel so guilty saying no?",
+  "answerLead": "Clear and kind. No essay needed.",
+  "answerTry": "Try: “I can't this Saturday, but I hope you find someone!”",
+  "good": "I can't this Saturday, but I hope you find someone!",
+  "reply": "No worries! Thanks anyway 😊",
+  "voice": "male",
+  "narration": [
+   "[anxious] A favor you can't do. And the guilt shows up before the answer.",
+   "[regretful, slower] Four apologies and a life story. For a simple no.",
+   "[calm, warm] So you pause. You tell Tack you feel guilty saying no. And it helps you keep it short and kind.",
+   "[relieved] One line. No apology needed. And nobody's upset.",
+   "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
+  ]
+ },
+ "hosting": {
+  "contact": "Jess",
+  "contactSub": "Sister",
+  "initial": "J",
+  "caption1": "Hosting. Again.",
+  "incoming": "So I'm assuming you're hosting Christmas again this year? 😊",
+  "bad": "Of course I am. Because nobody else in this family ever offers.",
+  "question": "My family assumes I'll host Christmas again. I love it, but I'm exhausted. How do I ask for help?",
+  "answerLead": "Ask for what you need, not credit for what you've done.",
+  "answerTry": "Try: “I'd love to host, but I need help this year. Could everyone bring a dish and stay to clean up?”",
+  "good": "I'd love to host, but I need help this year. Could everyone bring a dish and stay to clean up?",
+  "reply": "Of course! I'll bring dessert and do dishes. Should've offered sooner ❤️",
+  "voice": "male",
+  "narration": [
+   "[tired, exasperated] Hosting again. And years of doing it alone are about to come out.",
+   "[regretful, slower] But resentment isn't really what you want to bring to Christmas.",
+   "[calm, warm] So you pause. You tell Tack you love hosting, and you're worn out. And it helps you ask for help.",
+   "[warm, relieved] A real ask. Not a guilt trip. And this year, everyone pitches in.",
+   "[warm, steady] Stay anchored. Find direction. The Anchored Compass."
+  ]
  }
 }
