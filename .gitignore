@@ -3,3 +3,6 @@
 prev_*.png
 animated/series/_src/cfg.js
 silent.mp4
+*.wav
+animated/think/[1-7] *.mp4
+__pycache__/
