@@ -10,3 +10,5 @@
 **Story arc:** start with the real feeling (irritated is good), type it and stop, tell TAC both sides, TAC asks the one question that could change the answer, the realization, the better reply, a short reflection. About 60 to 70 seconds. TAC never knows a fact nobody told it.
 
 **Files:** `stories.json` (phone text), `storyboards.md` (approved scripts), `build.py <name> [preview]`, `timeline.py` (timing from the spoken words), `captions.py`.
+
+**Schedule rule (owner, Dec 27, 2026):** mix the videos across channels so each channel shows a different one on any given day. X 10:30 AM, Instagram and Facebook 11:00 AM, YouTube 4:00 PM, TikTok 6:00 PM Central.
